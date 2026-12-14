@@ -3,408 +3,402 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Saveen Thathsara — IT Project Coordination & Software QA</title>
-<meta name="description" content="Portfolio of Saveen Thathsara: IT project coordination, software quality assurance and full-stack development. SLIIT undergraduate, Sri Lanka Ports Authority, founder of Zenori Creative.">
-<meta property="og:title" content="Saveen Thathsara — Portfolio">
-<meta property="og:description" content="IT project coordination · Software QA · Full-stack development">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23f97316'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>ST</text></svg>">
+<title>Saveen Thathsara | IT Project Coordination, Software QA and Full-Stack Development</title>
+<meta name="description" content="Portfolio of Saveen Thathsara: IT project coordination, software quality assurance and full-stack development. BSc (Hons) IT undergraduate at SLIIT, Software QA at Sri Lanka Ports Authority, founder of Zenori Creative.">
+<meta property="og:title" content="Saveen Thathsara | Portfolio">
+<meta property="og:description" content="IT project coordination, software QA and full-stack development.">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/175837689?s=400&v=4">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/175837689?s=64&v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b0f17; --bg2:#111827; --card:#131a26; --line:#1f2a3a;
-  --text:#e6edf6; --muted:#93a1b5; --accent:#f97316; --accent2:#fb923c; --ok:#22c55e;
-  --shadow:0 20px 60px -20px rgba(0,0,0,.6);
+  --navy:#0b2545; --navy-2:#13315c; --blue:#1f5fbf; --blue-soft:#e8f0fb;
+  --bg:#ffffff; --bg-alt:#f5f7fa; --card:#ffffff; --line:#e3e8ef;
+  --text:#1c2430; --muted:#5b6778; --gold:#c9a227;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.12);
 }
-[data-theme="light"]{
-  --bg:#f7f8fb; --bg2:#eef1f6; --card:#ffffff; --line:#e2e7ef;
-  --text:#0f172a; --muted:#56657a; --shadow:0 20px 50px -25px rgba(15,23,42,.25);
+[data-theme="dark"]{
+  --bg:#0d1520; --bg-alt:#111c2a; --card:#142133; --line:#22334a;
+  --text:#e6ecf3; --muted:#9aa8ba; --blue:#5b9bf0; --blue-soft:#17304f; --navy:#081a30; --navy-2:#0e2746;
+  --shadow:0 8px 24px -12px rgba(0,0,0,.5);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;transition:background .3s,color .3s}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:16px;transition:background .25s,color .25s}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15}
-.mono{font-family:"JetBrains Mono",monospace}
-
-/* background */
-.bg-grid{position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-  background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 70%);opacity:.55}
-.glow{position:fixed;width:620px;height:620px;border-radius:50%;filter:blur(120px);z-index:-1;opacity:.18;background:var(--accent);top:-260px;right:-160px;pointer-events:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;letter-spacing:-.01em;line-height:1.15}
+h3{font-weight:600;line-height:1.3}
 
 /* nav */
-nav{position:sticky;top:14px;z-index:50;margin-top:14px}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 14px 10px 16px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(12px)}
-.brand{display:flex;align-items:center;gap:10px;font-family:Sora;font-weight:700}
-.logo{width:34px;height:34px;border-radius:10px;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:14px;font-weight:800}
-.links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
-.links a:hover{color:var(--text)}
+header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:700;font-size:17px;color:var(--navy)}
+[data-theme="dark"] .brand{color:var(--text)}
+.links{display:flex;gap:26px;font-size:14.5px;color:var(--muted)}
+.links a:hover{color:var(--blue)}
 .nav-right{display:flex;gap:10px;align-items:center}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:12px;font-weight:600;font-size:14px;border:1px solid var(--line);transition:transform .2s,background .2s,border-color .2s;cursor:pointer;background:transparent;color:var(--text)}
-.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn.primary:hover{background:var(--accent2)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:8px;font-weight:600;font-size:14.5px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;transition:all .2s}
+.btn:hover{border-color:var(--blue);color:var(--blue)}
+.btn.primary{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn.primary:hover{background:var(--navy-2);color:#fff}
+[data-theme="dark"] .btn.primary{background:var(--blue);border-color:var(--blue)}
 .btn.sm{padding:7px 12px;font-size:13px}
 .menu-btn{display:none}
 
 /* hero */
-.hero{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center;padding:88px 0 72px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);background:var(--card)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 25%,transparent)}
-.hero h1{font-size:clamp(44px,7vw,78px);font-weight:800;letter-spacing:-.03em;margin:22px 0 12px}
-.hero h1 span{color:var(--accent)}
-.role{font-size:22px;color:var(--muted);min-height:34px}
-.role b{color:var(--text);font-weight:600}
-.caret{display:inline-block;width:2px;height:22px;background:var(--accent);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.lead{margin:20px 0 30px;font-size:17px;color:var(--muted);max-width:560px}
-.lead strong{color:var(--text)}
+.hero{background:linear-gradient(180deg,var(--bg-alt),var(--bg));border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center;padding:80px 0 72px}
+.kicker{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.hero h1{font-size:clamp(40px,6vw,60px);color:var(--navy);margin-bottom:14px}
+[data-theme="dark"] .hero h1{color:var(--text)}
+.hero .role{font-size:19px;font-weight:500;color:var(--text);margin-bottom:18px}
+.hero p.lead{color:var(--muted);font-size:16.5px;max-width:560px;margin-bottom:28px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
-.profile{padding:30px;text-align:center;position:relative;overflow:hidden}
-.profile::before{content:"";position:absolute;inset:0 0 auto 0;height:110px;background:linear-gradient(135deg,var(--accent),#7c2d12);opacity:.9}
-.avatar{position:relative;width:112px;height:112px;margin:38px auto 14px;border-radius:50%;background:var(--bg2);border:5px solid var(--card);display:grid;place-items:center;font-family:Sora;font-size:38px;font-weight:800;color:var(--accent)}
-.profile h3{font-size:22px}
-.profile p{color:var(--muted);font-size:14px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 18px}
-.stat{padding:14px 8px;border:1px solid var(--line);border-radius:14px;background:var(--bg2)}
-.stat b{display:block;font-family:Sora;font-size:22px}
-.stat span{font-size:11.5px;color:var(--muted);line-height:1.3;display:block}
-.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.tag{font-size:12px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--bg2)}
+.photo-wrap{position:relative;justify-self:center}
+.photo-wrap::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--blue);border-radius:16px;opacity:.35}
+.photo{position:relative;width:320px;height:360px;object-fit:cover;object-position:center 25%;border-radius:16px;box-shadow:var(--shadow);background:var(--bg-alt)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.fact{padding:22px 20px;border-right:1px solid var(--line)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-family:"Source Serif 4",serif;font-size:26px;color:var(--navy)}
+[data-theme="dark"] .fact b{color:var(--text)}
+.fact span{font-size:13.5px;color:var(--muted)}
 
 /* sections */
-section{padding:72px 0}
-.eyebrow{font-size:13px;color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-weight:600}
-.sec-title{font-size:clamp(30px,4vw,42px);margin:8px 0 14px;letter-spacing:-.02em}
-.sec-sub{color:var(--muted);max-width:640px;margin-bottom:38px}
+section{padding:84px 0}
+section.alt{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:40px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.sec-head h2{font-size:clamp(28px,3.6vw,38px);color:var(--navy);margin-top:6px}
+[data-theme="dark"] .sec-head h2{color:var(--text)}
+.sec-head p{color:var(--muted);margin-top:10px;max-width:640px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
 
-.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:28px}
-.about-grid .card{padding:28px}
-.about-grid p+p{margin-top:14px}
-.about-grid p{color:var(--muted)}
-.about-grid p strong{color:var(--text)}
+/* about */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:32px}
+.about .text p{color:var(--muted);margin-bottom:14px}
+.about .text strong{color:var(--text)}
 .focus{display:grid;gap:12px}
-.focus div{display:flex;gap:14px;align-items:flex-start;padding:14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
-.focus i{font-style:normal;font-size:20px}
+.focus .card{padding:16px 18px;border-left:3px solid var(--blue)}
 .focus b{display:block;font-size:15px}
-.focus small{color:var(--muted);font-size:13px}
+.focus small{color:var(--muted);font-size:13.5px}
 
 /* timeline */
-.timeline{position:relative;display:grid;gap:22px}
-.timeline::before{content:"";position:absolute;left:19px;top:8px;bottom:8px;width:2px;background:var(--line)}
-.t-item{display:grid;grid-template-columns:40px 1fr;gap:18px}
-.t-dot{width:40px;height:40px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:18px;position:relative;z-index:1}
-.t-body{padding:22px 24px}
-.t-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.t-head h3{font-size:19px}
-.t-org{color:var(--accent);font-weight:600;font-size:15px}
-.t-date{font-size:13px;color:var(--muted);white-space:nowrap}
-.t-body ul{margin:12px 0 0 18px;color:var(--muted);font-size:15px}
-.t-body li{margin:5px 0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chip{font-size:12px;padding:4px 10px;border-radius:8px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent2);font-family:"JetBrains Mono",monospace}
-[data-theme="light"] .chip{color:#c2410c}
+.timeline{display:grid;gap:18px}
+.t-item{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:26px 28px}
+.t-date{font-size:14px;color:var(--muted);font-weight:500}
+.t-item h3{font-size:18px}
+.t-org{color:var(--blue);font-weight:600;font-size:15px;margin-bottom:8px}
+.t-item ul{margin:8px 0 0 18px;color:var(--muted);font-size:15px}
+.t-item li{margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chip{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-weight:500}
 
 /* projects */
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.proj{padding:26px;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
-.proj:hover{transform:translateY(-4px);border-color:var(--accent)}
-.proj-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
-.proj-icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:var(--bg2);border:1px solid var(--line)}
-.proj-label{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:3px 10px;border-radius:999px}
-.proj h3{font-size:20px;margin-bottom:8px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.proj{padding:24px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.proj:hover{transform:translateY(-3px);border-color:var(--blue)}
+.proj-label{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.proj h3{font-size:19px;margin:6px 0 8px;color:var(--navy)}
+[data-theme="dark"] .proj h3{color:var(--text)}
 .proj p{color:var(--muted);font-size:15px;flex:1}
-.proj-link{margin-top:18px;font-size:14px;font-weight:600;color:var(--accent)}
-.proj-link:hover{text-decoration:underline}
+.proj-link{margin-top:16px;font-size:14px;font-weight:600;color:var(--blue)}
 
 /* skills */
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .skill{padding:24px}
-.skill h3{font-size:17px;margin-bottom:14px;display:flex;gap:10px;align-items:center}
-.skill .tags{justify-content:flex-start}
-.skill .tag{color:var(--text)}
+.skill h3{font-size:16px;margin-bottom:12px;color:var(--navy)}
+[data-theme="dark"] .skill h3{color:var(--text)}
+.skill .chips{margin-top:0}
 
-/* leadership + edu */
-.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.list-card{padding:26px}
-.list-card h3{font-size:19px;margin-bottom:16px}
-.li{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
-.li:first-of-type{border-top:0;padding-top:0}
-.li i{font-style:normal;font-size:20px;width:28px}
-.li b{display:block}
-.li small{color:var(--muted);font-size:13.5px}
+/* volunteering */
+.vol-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vol{padding:20px 22px;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:start}
+.vol h3{font-size:16px}
+.vol .org{color:var(--blue);font-size:14.5px;font-weight:500;grid-column:1}
+.vol .when{font-size:13px;color:var(--muted);white-space:nowrap;grid-row:1;grid-column:2}
+.vol.current{border-left:3px solid var(--gold)}
+.vol-note{margin-top:22px;color:var(--muted);font-size:15px}
+
+/* education */
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.edu .card{padding:24px}
+.edu h3{font-size:17px}
+.edu p{color:var(--muted);font-size:15px;margin-top:4px}
 
 /* contact */
-.contact{padding:48px;text-align:center;position:relative;overflow:hidden}
-.contact::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--accent);filter:blur(140px);opacity:.15;left:50%;top:-200px;transform:translateX(-50%)}
-.contact h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px;position:relative}
-.contact p{color:var(--muted);max-width:520px;margin:0 auto 26px;position:relative}
-.contact .cta{justify-content:center;position:relative}
-footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
+.contact{padding:48px;text-align:center;background:var(--navy);color:#fff;border-radius:14px}
+.contact h2{color:#fff;font-size:clamp(26px,3.4vw,34px);margin-bottom:10px}
+.contact p{color:#c8d3e2;max-width:540px;margin:0 auto 26px}
+.contact .btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.contact .btn:hover{border-color:#fff}
+.contact .btn.primary{background:#fff;color:var(--navy);border-color:#fff}
+footer{padding:32px 0 40px;text-align:center;color:var(--muted);font-size:14px}
 
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 
-@media (max-width:920px){
-  .hero,.about-grid,.two{grid-template-columns:1fr}
-  .hero{padding-top:56px;gap:40px}
+@media (max-width:900px){
+  .hero-grid,.about,.edu,.vol-grid{grid-template-columns:1fr}
+  .hero-grid{padding:56px 0;gap:40px}
+  .photo-wrap{order:-1}
+  .photo{width:240px;height:270px}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .fact:nth-child(2){border-right:0}
+  .fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
   .projects,.skills{grid-template-columns:1fr}
-  .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px}
+  .t-item{grid-template-columns:1fr;gap:6px}
+  .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--card);border-bottom:1px solid var(--line);padding:8px 24px}
   .links.open{display:flex}
-  .links a{padding:12px 14px}
+  .links a{padding:12px 0}
   .menu-btn{display:inline-flex}
   .hide-sm{display:none}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-.t-item{grid-template-columns:16px 1fr}.timeline::before{left:7px}.t-dot{width:16px;height:16px;border-radius:50%;background:var(--accent);border:4px solid var(--bg);margin-top:26px}.proj-top{justify-content:flex-start}.focus div,.li{gap:0}.li{display:block}.li span{display:block}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="bg-grid"></div><div class="glow"></div>
 
-<div class="wrap">
-<nav>
-  <div class="nav-inner">
-    <a href="#top" class="brand"><span class="logo">ST</span>Saveen Thathsara</a>
-    <div class="links" id="links">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#leadership">Leadership</a>
-    </div>
+<header class="top">
+  <div class="wrap nav">
+    <a href="#top" class="brand">Saveen Thathsara</a>
+    <nav class="links" id="links">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#volunteering">Volunteering</a><a href="#education">Education</a>
+    </nav>
     <div class="nav-right">
-      <button class="btn sm" id="theme" aria-label="Toggle theme">Light</button>
+      <button class="btn sm" id="theme" aria-label="Toggle colour theme">Dark</button>
       <a class="btn sm primary hide-sm" href="#contact">Contact</a>
-      <button class="btn sm menu-btn" id="menu" aria-label="Menu">Menu</button>
+      <button class="btn sm menu-btn" id="menu" aria-label="Open menu">Menu</button>
     </div>
-  </div>
-</nav>
-
-<header class="hero" id="top">
-  <div>
-    <span class="pill"><span class="dot"></span>Based in Colombo, Sri Lanka</span>
-    <h1>Saveen<br><span>Thathsara</span></h1>
-    <div class="role">I work in <b id="typed"></b><span class="caret"></span></div>
-    <p class="lead">I turn plans into delivered results. I'm a <strong>BSc (Hons) IT undergraduate at SLIIT</strong> working in <strong>software quality assurance at Sri Lanka Ports Authority</strong>, a former <strong>Deputy Project Manager of the Northern Investment Summit 2026</strong>, and the founder of <strong>Zenori Creative</strong>.</p>
-    <div class="cta">
-      <a class="btn primary" href="#projects">View my work →</a>
-      <a class="btn" href="https://github.com/SThathsara-u" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/saveen-thathsara-715a5b21a" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
-  <div class="card profile reveal">
-    <div class="avatar">ST</div>
-    <h3>Saveen Thathsara</h3>
-    <p>IT Project Coordination · Software QA · Full-Stack</p>
-    <div class="stats">
-      <div class="stat"><b>500+</b><span>Summit participants coordinated</span></div>
-      <div class="stat"><b>79</b><span>Summit speakers &amp; panelists</span></div>
-      <div class="stat"><b>1</b><span>Company founded</span></div>
-    </div>
-    <div class="tags"><span class="tag">SLPA</span><span class="tag">SLIIT</span><span class="tag">Zenori Creative</span><span class="tag">Leo D5</span></div>
   </div>
 </header>
 
-<section id="about" class="reveal">
-  <div class="eyebrow">About</div>
-  <h2 class="sec-title">Where technology meets delivery</h2>
-  <div class="about-grid">
-    <div class="card">
-      <p>I'm part of the <strong>IS Division at Sri Lanka Ports Authority</strong>, testing enterprise systems used across the organisation. The role has shown me the whole software delivery lifecycle in practice, from test cases and QA reports to user guides and supporting rollout for end users.</p>
-      <p>Before this I was <strong>Deputy Project Manager for the Northern Investment Summit 2026</strong>, a national-level initiative by The Management Club of Sri Lanka with 500+ participants and 79 speakers. I worked across planning, stakeholder coordination and on-the-ground execution.</p>
-      <p>I also founded <strong>Zenori Creative</strong>, where I manage client projects end to end across branding, digital marketing, web development and content.</p>
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">Colombo, Sri Lanka</span>
+        <h1>Saveen Thathsara</h1>
+        <div class="role">IT Project Coordination &middot; Software Quality Assurance &middot; Full-Stack Development</div>
+        <p class="lead">I turn plans into delivered results by aligning people, managing timelines and keeping projects moving from start to finish. I am a BSc (Hons) IT undergraduate at SLIIT, working in software quality assurance at Sri Lanka Ports Authority, and the founder of Zenori Creative.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View my work</a>
+          <a class="btn" href="https://github.com/SThathsara-u" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/saveen-thathsara-715a5b21a" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="photo-wrap">
+        <img class="photo" src="https://avatars.githubusercontent.com/u/175837689?s=640&v=4" alt="Saveen Thathsara" width="320" height="360">
+      </div>
     </div>
-    <div class="focus">
-      <div><span><b>IT project management</b><small>Planning, timelines, stakeholder alignment</small></span></div>
-      <div><span><b>Software quality assurance</b><small>Manual testing, Selenium automation, AI-assisted QA</small></span></div>
-      <div><span><b>Full-stack development</b><small>Spring Boot, React, Next.js, Node.js, MySQL</small></span></div>
-      <div><span><b>Digital marketing</b><small>Branding, content and campaigns</small></span></div>
+    <div class="facts">
+      <div class="fact"><b>SLPA</b><span>Software QA, IS Division</span></div>
+      <div class="fact"><b>500+</b><span>Participants at the Northern Investment Summit 2026</span></div>
+      <div class="fact"><b>10+</b><span>Leo and Lions leadership roles since 2023</span></div>
+      <div class="fact"><b>8</b><span>Software projects on GitHub</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">About</div><h2>Where technology meets delivery</h2></div>
+    <div class="about">
+      <div class="text reveal">
+        <p>I am part of the <strong>IS Division at Sri Lanka Ports Authority</strong>, testing enterprise systems used across the organisation. The role has given me a practical view of the full software delivery lifecycle, from test cases and QA reports to user guides and supporting rollout for end users.</p>
+        <p>Before this I served as <strong>Deputy Project Manager for the Northern Investment Summit 2026</strong>, a national-level initiative by The Management Club of Sri Lanka with 500+ participants and 79 speakers, working across planning, stakeholder coordination and on-the-ground execution.</p>
+        <p>I also founded <strong>Zenori Creative</strong>, where I manage client projects end to end across branding, digital marketing, web development and content. Leadership has been a constant alongside this, through district and multiple-district roles in the Leo and Lions movements.</p>
+      </div>
+      <div class="focus reveal">
+        <div class="card"><b>IT project management</b><small>Planning, timelines, stakeholder alignment</small></div>
+        <div class="card"><b>Software quality assurance</b><small>Manual testing, Selenium automation, AI-assisted QA</small></div>
+        <div class="card"><b>Full-stack development</b><small>Spring Boot, React, Next.js, Node.js, Flutter</small></div>
+        <div class="card"><b>Digital marketing</b><small>Branding, content and campaigns</small></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="experience">
-  <div class="reveal">
-    <div class="eyebrow">Experience</div>
-    <h2 class="sec-title">What I've been working on</h2>
-  </div>
-  <div class="timeline">
-    <div class="t-item reveal">
-      <div class="t-dot"></div>
-      <div class="card t-body">
-        <div class="t-head"><div><h3>Software Quality Assurance Intern</h3><div class="t-org">Sri Lanka Ports Authority · IS Division</div></div><span class="t-date">Jul 2026 – Present</span></div>
-        <ul>
-          <li>Test several enterprise systems, including inventory, hardware repair and medical management systems, and write QA reports for supervisors.</li>
-          <li>Use manual testing, Selenium automation and AI-assisted QA, and check AI-generated results before relying on them.</li>
-          <li>Prepared user manuals, a prototype presentation and Sinhala user-guide videos to support rollout to end users.</li>
-          <li>Helped build a CPU and monitor inventory database with barcode and QR code scanning.</li>
-        </ul>
-        <div class="chips"><span class="chip">Selenium</span><span class="chip">Test cases</span><span class="chip">QA reporting</span><span class="chip">PHP</span><span class="chip">MySQL</span></div>
+<section id="experience" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Experience</div><h2>Professional experience</h2></div>
+    <div class="timeline">
+      <div class="card t-item reveal">
+        <div class="t-date">Jul 2026 &ndash; Present</div>
+        <div>
+          <h3>Software Quality Assurance Intern</h3>
+          <div class="t-org">Sri Lanka Ports Authority &middot; IS Division</div>
+          <ul>
+            <li>Test enterprise systems, including inventory, hardware repair and medical management systems, and write QA reports for supervisors.</li>
+            <li>Use manual testing, Selenium automation and AI-assisted QA, and verify AI-generated results before relying on them.</li>
+            <li>Prepared user manuals, a prototype presentation and Sinhala user-guide videos to support rollout to end users.</li>
+            <li>Helped build a CPU and monitor inventory register with barcode and QR code scanning.</li>
+          </ul>
+          <div class="chips"><span class="chip">Selenium</span><span class="chip">Test cases</span><span class="chip">QA reporting</span><span class="chip">PHP</span><span class="chip">MySQL</span></div>
+        </div>
       </div>
-    </div>
-    <div class="t-item reveal">
-      <div class="t-dot"></div>
-      <div class="card t-body">
-        <div class="t-head"><div><h3>Deputy Project Manager</h3><div class="t-org">Northern Investment Summit 2026 · The Management Club of Sri Lanka</div></div><span class="t-date">2026 · 55 days</span></div>
-        <ul>
-          <li>Helped deliver a 2-day national summit with 500+ local and international participants and 79 speakers and panelists.</li>
-          <li>Worked across planning, stakeholder coordination and on-the-ground execution with the project management unit.</li>
-        </ul>
-        <div class="chips"><span class="chip">Project planning</span><span class="chip">Stakeholder management</span><span class="chip">Event delivery</span></div>
+      <div class="card t-item reveal">
+        <div class="t-date">2026 &middot; 55 days</div>
+        <div>
+          <h3>Deputy Project Manager</h3>
+          <div class="t-org">Northern Investment Summit 2026 &middot; The Management Club of Sri Lanka</div>
+          <ul>
+            <li>Helped deliver a two-day national summit with 500+ local and international participants and 79 speakers and panelists.</li>
+            <li>Worked across planning, stakeholder coordination and on-the-ground execution with the project management unit.</li>
+          </ul>
+          <div class="chips"><span class="chip">Project planning</span><span class="chip">Stakeholder management</span><span class="chip">Event delivery</span></div>
+        </div>
       </div>
-    </div>
-    <div class="t-item reveal">
-      <div class="t-dot"></div>
-      <div class="card t-body">
-        <div class="t-head"><div><h3>Founder</h3><div class="t-org">Zenori Creative (Pvt) Limited</div></div><span class="t-date">Present</span></div>
-        <ul>
-          <li>Run client projects from the first brief to final delivery across branding, digital marketing, web development and content.</li>
-          <li>Delivered the official coffee table book for NSBM Green University's 10th anniversary: editorial design, photography and visual storytelling.</li>
-        </ul>
-        <div class="chips"><span class="chip">Client delivery</span><span class="chip">Branding</span><span class="chip">Web</span><span class="chip">Content</span></div>
+      <div class="card t-item reveal">
+        <div class="t-date">Present</div>
+        <div>
+          <h3>Founder</h3>
+          <div class="t-org">Zenori Creative (Pvt) Limited</div>
+          <ul>
+            <li>Run client projects from the first brief to final delivery across branding, digital marketing, web development and content.</li>
+            <li>Delivered the official coffee table book for NSBM Green University's 10th anniversary: editorial design, photography and visual storytelling.</li>
+          </ul>
+          <div class="chips"><span class="chip">Client delivery</span><span class="chip">Branding</span><span class="chip">Web</span><span class="chip">Content</span></div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <section id="projects">
-  <div class="reveal">
-    <div class="eyebrow">Projects</div>
-    <h2 class="sec-title">Selected work</h2>
-    <p class="sec-sub">Software projects I've built on my own and with university teams.</p>
-  </div>
-  <div class="projects">
-    <a class="card proj reveal" href="https://github.com/SThathsara-u/intelligent-betel-leaf-app" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-label">Research · SLIIT</span></div>
-      <h3>Intelligent Betel Leaf Management App</h3>
-      <p>Final-year research project (R62-IT-062). A mobile app that runs AI models on the phone to detect leaf diseases and pests, grade leaf quality and predict yield, even offline. Research paper submitted to ICAC 2026.</p>
-      <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">ONNX</span><span class="chip">Machine learning</span></div>
-      <span class="proj-link">View on GitHub →</span>
-    </a>
-    <a class="card proj reveal" href="https://github.com/SThathsara-u/betel-ai-research-website" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-label">Research · Web</span></div>
-      <h3>Betel AI Research Website</h3>
-      <p>Public website and admin portal for the Intelligent Betel Leaf Management System research project, presenting the team, milestones and findings.</p>
-      <div class="chips"><span class="chip">Node.js</span><span class="chip">JavaScript</span><span class="chip">Docker</span></div>
-      <span class="proj-link">View on GitHub →</span>
-    </a>
-    <a class="card proj reveal" href="https://github.com/SThathsara-u/blood-bank-management-system" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-label">Full-stack</span></div>
-      <h3>Blood Bank Management System</h3>
-      <p>Connects donors, hospitals and administrators: donor eligibility checks, appointments and blood camps, inventory with expiry tracking, hospital requests by urgency, and emergency alerts by email and SMS.</p>
-      <div class="chips"><span class="chip">Spring Boot</span><span class="chip">React</span><span class="chip">MySQL</span><span class="chip">Twilio</span></div>
-      <span class="proj-link">View on GitHub →</span>
-    </a>
-    <a class="card proj reveal" href="https://github.com/SThathsara-u/creative-pulse" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-label">Full-stack</span></div>
-      <h3>CreativePulse</h3>
-      <p>Social learning platform where users share posts and media, follow learning plans, earn achievements and get notifications, with Google sign-in.</p>
-      <div class="chips"><span class="chip">React</span><span class="chip">Spring Boot</span><span class="chip">MongoDB</span><span class="chip">OAuth 2.0</span></div>
-      <span class="proj-link">View on GitHub →</span>
-    </a>
-    <a class="card proj reveal" href="https://github.com/SThathsara-u/pixels-suite-automation" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-label">QA automation</span></div>
-      <h3>PixelsSuite Test Automation</h3>
-      <p>End-to-end UI test automation for an online image-resizing tool, written with Selenium WebDriver and TestNG.</p>
-      <div class="chips"><span class="chip">Java</span><span class="chip">Selenium</span><span class="chip">TestNG</span><span class="chip">Maven</span></div>
-      <span class="proj-link">View on GitHub →</span>
-    </a>
-    <a class="card proj reveal" href="https://github.com/SThathsara-u/kandySaloon" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-label">Team · ITPM</span></div>
-      <h3>Kandy Saloon</h3>
-      <p>Salon platform with online bookings and availability, staff and inventory management, supplier tracking and AI hairstyle suggestions.</p>
-      <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span></div>
-      <span class="proj-link">View on GitHub →</span>
-    </a>
-    <a class="card proj reveal" href="https://github.com/SThathsara-u/vehicle-service-system" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-label">Team · IWT</span></div>
-      <h3>Vehicle Service System</h3>
-      <p>Service centre backend handling bookings, service packages, inventory, suppliers, reviews and email notifications, with JWT authentication.</p>
-      <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">JWT</span></div>
-      <span class="proj-link">View on GitHub →</span>
-    </a>
-    <a class="card proj reveal" href="https://github.com/SThathsara-u?tab=repositories" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-label">Mobile</span></div>
-      <h3>Android App Prototypes</h3>
-      <p>Learning Hub (learning and social content app) and Fit (fitness app): Kotlin prototypes covering sign-up, login, home, profile and notification screens.</p>
-      <div class="chips"><span class="chip">Kotlin</span><span class="chip">Android</span></div>
-      <span class="proj-link">View repositories →</span>
-    </a>
-  </div>
-</section>
-
-<section id="skills">
-  <div class="reveal">
-    <div class="eyebrow">Skills</div>
-    <h2 class="sec-title">Toolbox</h2>
-  </div>
-  <div class="skills">
-    <div class="card skill reveal"><h3>Development</h3><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Tailwind CSS</span></div></div>
-    <div class="card skill reveal"><h3>Quality assurance</h3><div class="tags"><span class="tag">Manual testing</span><span class="tag">Selenium</span><span class="tag">Test case design</span><span class="tag">Bug reporting</span><span class="tag">QA reports</span><span class="tag">AI-assisted testing</span><span class="tag">Postman</span><span class="tag">User manuals</span></div></div>
-    <div class="card skill reveal"><h3>Project &amp; business</h3><div class="tags"><span class="tag">Project planning</span><span class="tag">Stakeholder management</span><span class="tag">Team leadership</span><span class="tag">Event management</span><span class="tag">Digital marketing</span><span class="tag">Content writing</span><span class="tag">Git &amp; GitHub</span></div></div>
-  </div>
-</section>
-
-<section id="leadership">
-  <div class="two">
-    <div class="card list-card reveal">
-      <div class="eyebrow">Leadership</div>
-      <h3 style="margin-top:8px">Leading teams and communities</h3>
-      <div class="li"><span><b>District Vice President</b><small>Leo District 306 D5 · 2026/27, elected with 100% yes votes</small></span></div>
-      <div class="li"><span><b>President</b><small>Rotaract Club of Colombo Port City</small></span></div>
-      <div class="li"><span><b>Certified Leo Leader</b><small>Global Certification Capsule, IHRA, University of Colombo · 2024</small></span></div>
-      <div class="li"><span><b>Content Writer</b><small>The Second Look magazine: cover stories and interviews</small></span></div>
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Projects</div><h2>Selected work</h2><p>Software projects I have built on my own and with university teams.</p></div>
+    <div class="projects">
+      <a class="card proj reveal" href="https://github.com/SThathsara-u/intelligent-betel-leaf-app" target="_blank" rel="noopener">
+        <span class="proj-label">Research &middot; SLIIT</span>
+        <h3>Intelligent Betel Leaf Management App</h3>
+        <p>Final-year research project (R62-IT-062). A mobile app that runs AI models on the phone to detect leaf diseases and pests, grade leaf quality and predict yield, even offline. Research paper submitted to ICAC 2026.</p>
+        <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">ONNX</span><span class="chip">Machine learning</span></div>
+        <span class="proj-link">View on GitHub &rarr;</span>
+      </a>
+      <a class="card proj reveal" href="https://github.com/SThathsara-u/betel-ai-research-website" target="_blank" rel="noopener">
+        <span class="proj-label">Research &middot; Web</span>
+        <h3>Betel AI Research Website</h3>
+        <p>Public website and admin portal for the Intelligent Betel Leaf Management System research project, presenting the team, milestones and findings.</p>
+        <div class="chips"><span class="chip">Node.js</span><span class="chip">JavaScript</span><span class="chip">Docker</span></div>
+        <span class="proj-link">View on GitHub &rarr;</span>
+      </a>
+      <a class="card proj reveal" href="https://github.com/SThathsara-u/blood-bank-management-system" target="_blank" rel="noopener">
+        <span class="proj-label">Full-stack</span>
+        <h3>Blood Bank Management System</h3>
+        <p>Connects donors, hospitals and administrators: donor eligibility checks, appointments and blood camps, inventory with expiry tracking, hospital requests by urgency, and emergency alerts by email and SMS.</p>
+        <div class="chips"><span class="chip">Spring Boot</span><span class="chip">React</span><span class="chip">MySQL</span><span class="chip">Twilio</span></div>
+        <span class="proj-link">View on GitHub &rarr;</span>
+      </a>
+      <a class="card proj reveal" href="https://github.com/SThathsara-u/creative-pulse" target="_blank" rel="noopener">
+        <span class="proj-label">Full-stack</span>
+        <h3>CreativePulse</h3>
+        <p>Social learning platform where users share posts and media, follow learning plans, earn achievements and receive notifications, with Google sign-in.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">Spring Boot</span><span class="chip">MongoDB</span><span class="chip">OAuth 2.0</span></div>
+        <span class="proj-link">View on GitHub &rarr;</span>
+      </a>
+      <a class="card proj reveal" href="https://github.com/SThathsara-u/pixels-suite-automation" target="_blank" rel="noopener">
+        <span class="proj-label">QA automation</span>
+        <h3>PixelsSuite Test Automation</h3>
+        <p>End-to-end UI test automation for an online image-resizing tool, written with Selenium WebDriver and TestNG.</p>
+        <div class="chips"><span class="chip">Java</span><span class="chip">Selenium</span><span class="chip">TestNG</span><span class="chip">Maven</span></div>
+        <span class="proj-link">View on GitHub &rarr;</span>
+      </a>
+      <a class="card proj reveal" href="https://github.com/SThathsara-u/kandySaloon" target="_blank" rel="noopener">
+        <span class="proj-label">Team &middot; ITPM</span>
+        <h3>Kandy Saloon</h3>
+        <p>Salon platform with online bookings and availability, staff and inventory management, supplier tracking and AI hairstyle suggestions.</p>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span></div>
+        <span class="proj-link">View on GitHub &rarr;</span>
+      </a>
+      <a class="card proj reveal" href="https://github.com/SThathsara-u/vehicle-service-system" target="_blank" rel="noopener">
+        <span class="proj-label">Team &middot; IWT</span>
+        <h3>Vehicle Service System</h3>
+        <p>Service centre backend handling bookings, service packages, inventory, suppliers, reviews and email notifications, with JWT authentication.</p>
+        <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">JWT</span></div>
+        <span class="proj-link">View on GitHub &rarr;</span>
+      </a>
+      <a class="card proj reveal" href="https://github.com/SThathsara-u?tab=repositories" target="_blank" rel="noopener">
+        <span class="proj-label">Mobile</span>
+        <h3>Android App Prototypes</h3>
+        <p>Learning Hub (learning and social content app) and Fit (fitness app): Kotlin prototypes covering sign-up, login, home, profile and notification screens.</p>
+        <div class="chips"><span class="chip">Kotlin</span><span class="chip">Android</span></div>
+        <span class="proj-link">View repositories &rarr;</span>
+      </a>
     </div>
-    <div class="card list-card reveal">
-      <div class="eyebrow">Education</div>
-      <h3 style="margin-top:8px">Learning</h3>
-      <div class="li"><span><b>BSc (Hons) in Information Technology</b><small>Sri Lanka Institute of Information Technology (SLIIT)</small></span></div>
-      <div class="li"><span><b>Final-year research</b><small>Intelligent Betel Leaf Management System · paper submitted to ICAC 2026</small></span></div>
-      <div class="li"><span><b>Writing</b><small>LinkedIn article: "I Used AI in Software Testing. But Can We Really Trust Its Results?"</small></span></div>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Skills</div><h2>Skills and tools</h2></div>
+    <div class="skills">
+      <div class="card skill reveal"><h3>Development</h3><div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">Flutter</span><span class="chip">Kotlin</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">MongoDB</span></div></div>
+      <div class="card skill reveal"><h3>Quality assurance</h3><div class="chips"><span class="chip">Manual testing</span><span class="chip">Selenium</span><span class="chip">TestNG</span><span class="chip">Test case design</span><span class="chip">Bug reporting</span><span class="chip">QA reports</span><span class="chip">AI-assisted testing</span><span class="chip">Postman</span><span class="chip">User manuals</span></div></div>
+      <div class="card skill reveal"><h3>Project and business</h3><div class="chips"><span class="chip">Project planning</span><span class="chip">Stakeholder management</span><span class="chip">Team leadership</span><span class="chip">Event management</span><span class="chip">Digital marketing</span><span class="chip">Content writing</span><span class="chip">Git and GitHub</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="volunteering">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Volunteering</div><h2>Leadership and community service</h2><p>District and multiple-district roles in the Leo and Lions movements in Sri Lanka, focused on membership growth, leadership development and community service.</p></div>
+    <div class="vol-grid">
+      <div class="card vol current reveal"><h3>District Vice President</h3><span class="when">Jul 2026 &ndash; Present</span><span class="org">Leo District 306 D5</span></div>
+      <div class="card vol current reveal"><h3>Regional Coordinator</h3><span class="when">Jul 2026 &ndash; Present</span><span class="org">Lions District 306 D5</span></div>
+      <div class="card vol reveal"><h3>District Chief Coordinator &ndash; Membership</h3><span class="when">2025 &ndash; 2026</span><span class="org">Leo District 306 D5</span></div>
+      <div class="card vol reveal"><h3>LMD Council Director &ndash; Membership</h3><span class="when">2025 &ndash; 2026</span><span class="org">Leo Multiple District Council 306, Sri Lanka and Maldives</span></div>
+      <div class="card vol reveal"><h3>District Chief Coordinator of Service</h3><span class="when">2024 &ndash; 2025</span><span class="org">Leo District 306 B2</span></div>
+      <div class="card vol reveal"><h3>Zone Chairperson</h3><span class="when">Jul 2024 &ndash; Feb 2025</span><span class="org">Lions Clubs International</span></div>
+      <div class="card vol reveal"><h3>Multiple District Co-Chairperson &ndash; Finance Team</h3><span class="when">2023 &ndash; 2024</span><span class="org">Leo Multiple District Council 306, Sri Lanka and Maldives</span></div>
+      <div class="card vol reveal"><h3>District Chief Coordinator of Leadership</h3><span class="when">2023 &ndash; 2024</span><span class="org">Leo District 306 B2</span></div>
+      <div class="card vol reveal"><h3>District Chairperson &ndash; Environment</h3><span class="when">2023 &ndash; 2024</span><span class="org">Lions Clubs International</span></div>
+      <div class="card vol reveal"><h3>Club LCIF Coordinator</h3><span class="when">2023 &ndash; 2024</span><span class="org">Lions Clubs International</span></div>
+    </div>
+    <p class="vol-note reveal">Also: President, Rotaract Club of Colombo Port City &middot; Certified Leo Leader, Global Certification Capsule (IHRA, University of Colombo, 2024) &middot; Content writer for The Second Look magazine.</p>
+  </div>
+</section>
+
+<section id="education" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Education</div><h2>Education and research</h2></div>
+    <div class="edu">
+      <div class="card reveal"><h3>BSc (Hons) in Information Technology</h3><p>Sri Lanka Institute of Information Technology (SLIIT)</p></div>
+      <div class="card reveal"><h3>Final-year research: Intelligent Betel Leaf Management System</h3><p>Group project R62-IT-062 &middot; research paper submitted to ICAC 2026</p></div>
     </div>
   </div>
 </section>
 
 <section id="contact">
-  <div class="card contact reveal">
-    <div class="eyebrow">Contact</div>
-    <h2>Let's build something together</h2>
-    <p>I'm interested in IT project management, software delivery and QA roles. The quickest way to reach me is LinkedIn.</p>
-    <div class="cta">
-      <a class="btn primary" href="https://www.linkedin.com/in/saveen-thathsara-715a5b21a" target="_blank" rel="noopener">Message me on LinkedIn</a>
-      <a class="btn" href="https://github.com/SThathsara-u" target="_blank" rel="noopener">GitHub</a>
+  <div class="wrap">
+    <div class="contact reveal">
+      <h2>Let's work together</h2>
+      <p>I am interested in IT project management, software delivery and QA roles. The quickest way to reach me is LinkedIn.</p>
+      <div class="cta" style="justify-content:center">
+        <a class="btn primary" href="https://www.linkedin.com/in/saveen-thathsara-715a5b21a" target="_blank" rel="noopener">Message me on LinkedIn</a>
+        <a class="btn" href="https://github.com/SThathsara-u" target="_blank" rel="noopener">GitHub</a>
+      </div>
     </div>
   </div>
 </section>
-</div>
 
-<footer>© <span id="yr"></span> Saveen Thathsara · Built with HTML &amp; CSS, hosted on GitHub Pages</footer>
+<footer>&copy; <span id="yr"></span> Saveen Thathsara &middot; Hosted on GitHub Pages</footer>
 
 <script>
 (function(){
-  var roles=["IT project coordination","software quality assurance","full-stack development","digital marketing"];
-  var el=document.getElementById("typed"),i=0,j=0,del=false;
-  function tick(){
-    var w=roles[i];
-    el.textContent=w.slice(0,j);
-    if(!del&&j<w.length){j++;setTimeout(tick,70)}
-    else if(!del){del=true;setTimeout(tick,1600)}
-    else if(j>0){j--;setTimeout(tick,35)}
-    else{del=false;i=(i+1)%roles.length;setTimeout(tick,300)}
-  }
-  tick();
   document.getElementById("yr").textContent=new Date().getFullYear();
-  var root=document.documentElement,btn=document.getElementById("theme");
-  var saved=null;try{saved=localStorage.getItem("theme")}catch(e){}
-  function set(t){root.setAttribute("data-theme",t);btn.textContent=t==="light"?"Dark":"Light";try{localStorage.setItem("theme",t)}catch(e){}}
-  set(saved||"dark");
-  btn.onclick=function(){set(root.getAttribute("data-theme")==="light"?"dark":"light")};
+  var root=document.documentElement,btn=document.getElementById("theme"),saved=null;
+  try{saved=localStorage.getItem("theme")}catch(e){}
+  function set(t){if(t==="dark")root.setAttribute("data-theme","dark");else root.removeAttribute("data-theme");btn.textContent=t==="dark"?"Light":"Dark";try{localStorage.setItem("theme",t)}catch(e){}}
+  set(saved||"light");
+  btn.onclick=function(){set(root.getAttribute("data-theme")==="dark"?"light":"dark")};
   var links=document.getElementById("links");
   document.getElementById("menu").onclick=function(){links.classList.toggle("open")};
   links.querySelectorAll("a").forEach(function(a){a.onclick=function(){links.classList.remove("open")}});
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
   document.querySelectorAll(".reveal").forEach(function(n){io.observe(n)});
 })();
 </script>
