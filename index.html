@@ -391,8 +391,8 @@ footer{padding:32px 0 40px;text-align:center;color:var(--muted);font-size:14px}
 (function(){
   document.getElementById("yr").textContent=new Date().getFullYear();
   var root=document.documentElement,btn=document.getElementById("theme"),saved=null;
-  try{saved=localStorage.getItem("theme")}catch(e){}
-  function set(t){if(t==="dark")root.setAttribute("data-theme","dark");else root.removeAttribute("data-theme");btn.textContent=t==="dark"?"Light":"Dark";try{localStorage.setItem("theme",t)}catch(e){}}
+  try{saved=localStorage.getItem("pf-theme")}catch(e){}
+  function set(t){if(t==="dark")root.setAttribute("data-theme","dark");else root.removeAttribute("data-theme");btn.textContent=t==="dark"?"Light":"Dark";try{localStorage.setItem("pf-theme",t)}catch(e){}}
   set(saved||"light");
   btn.onclick=function(){set(root.getAttribute("data-theme")==="dark"?"light":"dark")};
   var links=document.getElementById("links");
