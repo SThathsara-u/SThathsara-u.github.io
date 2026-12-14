@@ -161,6 +161,7 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
   .hide-sm{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.t-item{grid-template-columns:16px 1fr}.timeline::before{left:7px}.t-dot{width:16px;height:16px;border-radius:50%;background:var(--accent);border:4px solid var(--bg);margin-top:26px}.proj-top{justify-content:flex-start}.focus div,.li{gap:0}.li{display:block}.li span{display:block}
 </style>
 </head>
 <body>
@@ -174,9 +175,9 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
       <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#leadership">Leadership</a>
     </div>
     <div class="nav-right">
-      <button class="btn sm" id="theme" aria-label="Toggle theme">☀️</button>
+      <button class="btn sm" id="theme" aria-label="Toggle theme">Light</button>
       <a class="btn sm primary hide-sm" href="#contact">Contact</a>
-      <button class="btn sm menu-btn" id="menu" aria-label="Menu">☰</button>
+      <button class="btn sm menu-btn" id="menu" aria-label="Menu">Menu</button>
     </div>
   </div>
 </nav>
@@ -216,10 +217,10 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
       <p>I also founded <strong>Zenori Creative</strong>, where I manage client projects end to end across branding, digital marketing, web development and content.</p>
     </div>
     <div class="focus">
-      <div><i>📋</i><span><b>IT project management</b><small>Planning, timelines, stakeholder alignment</small></span></div>
-      <div><i>🧪</i><span><b>Software quality assurance</b><small>Manual testing, Selenium automation, AI-assisted QA</small></span></div>
-      <div><i>💻</i><span><b>Full-stack development</b><small>Spring Boot, React, Next.js, Node.js, MySQL</small></span></div>
-      <div><i>📣</i><span><b>Digital marketing</b><small>Branding, content and campaigns</small></span></div>
+      <div><span><b>IT project management</b><small>Planning, timelines, stakeholder alignment</small></span></div>
+      <div><span><b>Software quality assurance</b><small>Manual testing, Selenium automation, AI-assisted QA</small></span></div>
+      <div><span><b>Full-stack development</b><small>Spring Boot, React, Next.js, Node.js, MySQL</small></span></div>
+      <div><span><b>Digital marketing</b><small>Branding, content and campaigns</small></span></div>
     </div>
   </div>
 </section>
@@ -231,7 +232,7 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
   </div>
   <div class="timeline">
     <div class="t-item reveal">
-      <div class="t-dot">⚓</div>
+      <div class="t-dot"></div>
       <div class="card t-body">
         <div class="t-head"><div><h3>Software Quality Assurance Intern</h3><div class="t-org">Sri Lanka Ports Authority · IS Division</div></div><span class="t-date">Jul 2026 – Present</span></div>
         <ul>
@@ -244,7 +245,7 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
       </div>
     </div>
     <div class="t-item reveal">
-      <div class="t-dot">📋</div>
+      <div class="t-dot"></div>
       <div class="card t-body">
         <div class="t-head"><div><h3>Deputy Project Manager</h3><div class="t-org">Northern Investment Summit 2026 · The Management Club of Sri Lanka</div></div><span class="t-date">2026 · 55 days</span></div>
         <ul>
@@ -255,7 +256,7 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
       </div>
     </div>
     <div class="t-item reveal">
-      <div class="t-dot">🚀</div>
+      <div class="t-dot"></div>
       <div class="card t-body">
         <div class="t-head"><div><h3>Founder</h3><div class="t-org">Zenori Creative (Pvt) Limited</div></div><span class="t-date">Present</span></div>
         <ul>
@@ -276,28 +277,28 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
   </div>
   <div class="projects">
     <a class="card proj reveal" href="https://github.com/SThathsara-u/blood-bank-management-system" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-icon">🩸</span><span class="proj-label">Full-stack</span></div>
+      <div class="proj-top"><span class="proj-label">Full-stack</span></div>
       <h3>Blood Bank Management System</h3>
       <p>Connects donors, hospitals and administrators: donor eligibility checks, appointments and blood camps, inventory with expiry tracking, hospital requests by urgency, and emergency alerts by email and SMS.</p>
       <div class="chips"><span class="chip">Spring Boot</span><span class="chip">React</span><span class="chip">MySQL</span><span class="chip">Twilio</span></div>
       <span class="proj-link">View on GitHub →</span>
     </a>
     <div class="card proj reveal">
-      <div class="proj-top"><span class="proj-icon">🌿</span><span class="proj-label">Research · SLIIT</span></div>
+      <div class="proj-top"><span class="proj-label">Research · SLIIT</span></div>
       <h3>Intelligent Betel Leaf Management System</h3>
       <p>Final-year group research project (R62-IT-062) building a betel leaf management app for farmers and sellers, informed by a field survey of 10 farmers and 3 sellers. Research paper submitted to ICAC 2026.</p>
       <div class="chips"><span class="chip">Research</span><span class="chip">Mobile app</span><span class="chip">AI</span></div>
       <span class="proj-link" style="color:var(--muted)">Group research project</span>
     </div>
     <a class="card proj reveal" href="https://github.com/SThathsara-u/kandySaloon" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-icon">💇</span><span class="proj-label">Team · ITPM</span></div>
+      <div class="proj-top"><span class="proj-label">Team · ITPM</span></div>
       <h3>Kandy Saloon</h3>
       <p>Salon platform with online bookings and availability, staff and inventory management, supplier tracking and AI hairstyle suggestions.</p>
       <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span></div>
       <span class="proj-link">View on GitHub →</span>
     </a>
     <a class="card proj reveal" href="https://github.com/SThathsara-u/vehicle-service-system" target="_blank" rel="noopener">
-      <div class="proj-top"><span class="proj-icon">🚗</span><span class="proj-label">Team · IWT</span></div>
+      <div class="proj-top"><span class="proj-label">Team · IWT</span></div>
       <h3>Vehicle Service System</h3>
       <p>Service centre backend handling bookings, service packages, inventory, suppliers, reviews and email notifications, with JWT authentication.</p>
       <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">JWT</span></div>
@@ -312,9 +313,9 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
     <h2 class="sec-title">Toolbox</h2>
   </div>
   <div class="skills">
-    <div class="card skill reveal"><h3>💻 Development</h3><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Tailwind CSS</span></div></div>
-    <div class="card skill reveal"><h3>🧪 Quality assurance</h3><div class="tags"><span class="tag">Manual testing</span><span class="tag">Selenium</span><span class="tag">Test case design</span><span class="tag">Bug reporting</span><span class="tag">QA reports</span><span class="tag">AI-assisted testing</span><span class="tag">Postman</span><span class="tag">User manuals</span></div></div>
-    <div class="card skill reveal"><h3>📋 Project &amp; business</h3><div class="tags"><span class="tag">Project planning</span><span class="tag">Stakeholder management</span><span class="tag">Team leadership</span><span class="tag">Event management</span><span class="tag">Digital marketing</span><span class="tag">Content writing</span><span class="tag">Git &amp; GitHub</span></div></div>
+    <div class="card skill reveal"><h3>Development</h3><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Tailwind CSS</span></div></div>
+    <div class="card skill reveal"><h3>Quality assurance</h3><div class="tags"><span class="tag">Manual testing</span><span class="tag">Selenium</span><span class="tag">Test case design</span><span class="tag">Bug reporting</span><span class="tag">QA reports</span><span class="tag">AI-assisted testing</span><span class="tag">Postman</span><span class="tag">User manuals</span></div></div>
+    <div class="card skill reveal"><h3>Project &amp; business</h3><div class="tags"><span class="tag">Project planning</span><span class="tag">Stakeholder management</span><span class="tag">Team leadership</span><span class="tag">Event management</span><span class="tag">Digital marketing</span><span class="tag">Content writing</span><span class="tag">Git &amp; GitHub</span></div></div>
   </div>
 </section>
 
@@ -323,17 +324,17 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
     <div class="card list-card reveal">
       <div class="eyebrow">Leadership</div>
       <h3 style="margin-top:8px">Leading teams and communities</h3>
-      <div class="li"><i>🦁</i><span><b>District Vice President</b><small>Leo District 306 D5 · 2026/27, elected with 100% yes votes</small></span></div>
-      <div class="li"><i>🌐</i><span><b>President</b><small>Rotaract Club of Colombo Port City</small></span></div>
-      <div class="li"><i>🎖️</i><span><b>Certified Leo Leader</b><small>Global Certification Capsule, IHRA, University of Colombo · 2024</small></span></div>
-      <div class="li"><i>✍️</i><span><b>Content Writer</b><small>The Second Look magazine: cover stories and interviews</small></span></div>
+      <div class="li"><span><b>District Vice President</b><small>Leo District 306 D5 · 2026/27, elected with 100% yes votes</small></span></div>
+      <div class="li"><span><b>President</b><small>Rotaract Club of Colombo Port City</small></span></div>
+      <div class="li"><span><b>Certified Leo Leader</b><small>Global Certification Capsule, IHRA, University of Colombo · 2024</small></span></div>
+      <div class="li"><span><b>Content Writer</b><small>The Second Look magazine: cover stories and interviews</small></span></div>
     </div>
     <div class="card list-card reveal">
       <div class="eyebrow">Education</div>
       <h3 style="margin-top:8px">Learning</h3>
-      <div class="li"><i>🎓</i><span><b>BSc (Hons) in Information Technology</b><small>Sri Lanka Institute of Information Technology (SLIIT)</small></span></div>
-      <div class="li"><i>🔬</i><span><b>Final-year research</b><small>Intelligent Betel Leaf Management System · paper submitted to ICAC 2026</small></span></div>
-      <div class="li"><i>📝</i><span><b>Writing</b><small>LinkedIn article: "I Used AI in Software Testing. But Can We Really Trust Its Results?"</small></span></div>
+      <div class="li"><span><b>BSc (Hons) in Information Technology</b><small>Sri Lanka Institute of Information Technology (SLIIT)</small></span></div>
+      <div class="li"><span><b>Final-year research</b><small>Intelligent Betel Leaf Management System · paper submitted to ICAC 2026</small></span></div>
+      <div class="li"><span><b>Writing</b><small>LinkedIn article: "I Used AI in Software Testing. But Can We Really Trust Its Results?"</small></span></div>
     </div>
   </div>
 </section>
@@ -369,7 +370,7 @@ footer{padding:36px 0 46px;text-align:center;color:var(--muted);font-size:14px}
   document.getElementById("yr").textContent=new Date().getFullYear();
   var root=document.documentElement,btn=document.getElementById("theme");
   var saved=null;try{saved=localStorage.getItem("theme")}catch(e){}
-  function set(t){root.setAttribute("data-theme",t);btn.textContent=t==="light"?"🌙":"☀️";try{localStorage.setItem("theme",t)}catch(e){}}
+  function set(t){root.setAttribute("data-theme",t);btn.textContent=t==="light"?"Dark":"Light";try{localStorage.setItem("theme",t)}catch(e){}}
   set(saved||"dark");
   btn.onclick=function(){set(root.getAttribute("data-theme")==="light"?"dark":"light")};
   var links=document.getElementById("links");
