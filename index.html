@@ -124,10 +124,12 @@ section.alt{background:var(--bg-alt);border-top:1px solid var(--line);border-bot
 .vol-note{margin-top:22px;color:var(--muted);font-size:15px}
 
 /* education */
-.edu{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.edu .card{padding:24px}
+.edu{display:grid;gap:14px}
+.edu-item{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:22px 28px}
+.edu-when{font-size:14px;color:var(--muted);font-weight:500}
 .edu h3{font-size:17px}
-.edu p{color:var(--muted);font-size:15px;margin-top:4px}
+.edu-inst{color:var(--blue);font-weight:600;font-size:15px;margin-top:2px}
+.edu-extra{color:var(--muted);font-size:14.5px;margin-top:6px}
 
 /* contact */
 .contact{padding:48px;text-align:center;background:var(--navy);color:#fff;border-radius:14px}
@@ -142,7 +144,8 @@ footer{padding:32px 0 40px;text-align:center;color:var(--muted);font-size:14px}
 .reveal.in{opacity:1;transform:none}
 
 @media (max-width:900px){
-  .hero-grid,.about,.edu,.vol-grid{grid-template-columns:1fr}
+  .hero-grid,.about,.vol-grid,.edu-item{grid-template-columns:1fr}
+  .edu-item{gap:4px}
   .hero-grid{padding:56px 0;gap:40px}
   .photo-wrap{order:-1}
   .photo{width:240px;height:270px}
@@ -364,10 +367,14 @@ footer{padding:32px 0 40px;text-align:center;color:var(--muted);font-size:14px}
 
 <section id="education" class="alt">
   <div class="wrap">
-    <div class="sec-head reveal"><div class="eyebrow">Education</div><h2>Education and research</h2></div>
+    <div class="sec-head reveal"><div class="eyebrow">Education</div><h2>Education and qualifications</h2></div>
     <div class="edu">
-      <div class="card reveal"><h3>BSc (Hons) in Information Technology</h3><p>Sri Lanka Institute of Information Technology (SLIIT)</p></div>
-      <div class="card reveal"><h3>Final-year research: Intelligent Betel Leaf Management System</h3><p>Group project R62-IT-062 &middot; research paper submitted to ICAC 2026</p></div>
+      <div class="card edu-item reveal"><div class="edu-when">Oct 2022 &ndash; Present</div><div><h3>BSc (Hons) in Information Technology</h3><p class="edu-inst">Sri Lanka Institute of Information Technology (SLIIT)</p><p class="edu-extra">Final-year research: Intelligent Betel Leaf Management System (R62-IT-062), research paper submitted to ICAC 2026.</p></div></div>
+      <div class="card edu-item reveal"><div class="edu-when">Apr 2024 &ndash; Jun 2024</div><div><h3>Global Certificate Course in Human Resources Management and Services</h3><p class="edu-inst">University of Colombo</p></div></div>
+      <div class="card edu-item reveal"><div class="edu-when">Apr 2022 &ndash; May 2022</div><div><h3>COL Skills Plus Level 3, English Language and Literature</h3><p class="edu-inst">British Council</p></div></div>
+      <div class="card edu-item reveal"><div class="edu-when">Jan 2019 &ndash; Jun 2021</div><div><h3>ATARI Certification of Professional Software Developer</h3><p class="edu-inst">Advanced Technologies and Research Institute of Sri Lanka (ATARI)</p><p class="edu-extra">First Class Honours</p></div></div>
+      <div class="card edu-item reveal"><div class="edu-when">Jun 2019 &ndash; Dec 2019</div><div><h3>ATARI Certification of Advanced Software Developer</h3><p class="edu-inst">Advanced Technologies and Research Institute of Sri Lanka (ATARI)</p><p class="edu-extra">Second Class Upper</p></div></div>
+      <div class="card edu-item reveal"><div class="edu-when">2008 &ndash; 2021</div><div><h3>G.C.E. Advanced Level, Engineering Technology stream</h3><p class="edu-inst">Ananda College, Colombo</p><p class="edu-extra">Program Coordinator, Young Invention Society &middot; Chief Coordinator, Engineering Technology Association &middot; Member, Leo Club of Ananda College</p></div></div>
     </div>
   </div>
 </section>
